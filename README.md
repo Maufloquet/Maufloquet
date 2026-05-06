@@ -128,4 +128,4 @@ Topa um papo? Manda mensagem:
 
 <p align="center">
   <sub>👀 Feito com Flutter no celular · Firebase no servidor · café em Salvador.</sub>
-</p>
+</p>  
