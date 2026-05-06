@@ -1,9 +1,8 @@
 <h1 align="center">🍊 Olá, eu sou o Mauricio!</h1>
 
 <p align="center">
-  Sou desenvolvedor formado em ADS com trajetória multidisciplinar.<br>
-  Comecei em <strong>vendas técnicas</strong>, passei por <strong>suporte corporativo N1/N2</strong> e hoje estou construindo<br>
-  o <strong>Datestre</strong> solo — aplicativo Flutter com IA integrada, em beta com testers reais (mai/2026).
+  Desenvolvedor mobile e cloud — foco em <strong>Flutter</strong>, <strong>Firebase</strong> e integração com <strong>LLMs</strong>.<br>
+  Construo o <strong>Datestre</strong> solo — aplicativo Flutter com IA integrada, em beta com testers reais (mai/2026).
 </p>
 
 <p align="center">
@@ -18,8 +17,7 @@
 ## 📝 Sobre mim
 
 - 🍊 **Idealizador e desenvolvedor solo do [Datestre](https://github.com/Maufloquet/datestre-showcase)** — aplicativo Flutter com IA integrada, em beta com testers reais (mai/2026)
-- 🎓 Recém-formado em **Análise e Desenvolvimento de Sistemas** pela Unifacs (2022 → 2025)
-- 🔄 Trajetória multidisciplinar: **vendas técnicas → suporte corporativo N1/N2 → desenvolvedor solo de produto em produção**
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** pela Unifacs (2022 → 2025)
 - 📱 **Mobile cross-platform**: Flutter / Dart com 492 testes automatizados (unit + widget + integration)
 - ☁️ **Arquitetura serverless**: Firebase Auth + Firestore + Cloud Functions + Storage + Remote Config
 - 🤖 **Integração com LLMs**: Anthropic Claude (Haiku + Sonnet) com cache híbrido e fallback léxico offline
@@ -74,8 +72,8 @@
 
 - 🍊 Tirando o **Datestre** do beta pra produção (App Store + Play Store)
 - 📚 Estudando pra certificação **AWS Cloud Practitioner** (jun/2026)
-- 🛠️ Construindo materiais didáticos sobre arquitetura serverless e integração com LLMs
-- 🎯 **Buscando primeira oportunidade CLT** como Dev Mobile / Cloud Junior / Suporte de TI
+- 🛠️ Aprofundando em arquitetura serverless e integração com LLMs em produção
+- 🤝 Aberto a colaborações e novas oportunidades em **mobile** ou **cloud**
 
 ## 🚀 Projeto em destaque
 
@@ -104,9 +102,10 @@ Aplicativo Flutter cross-platform com IA integrada para análise contextual de r
 - ☁️ **AWS Academy** — Cloud Foundations · Cloud Developing · Cloud Operations
 - 🔜 **Em estudo:** AWS Cloud Practitioner (jun/2026)
 
+
 ## 💬 Vamos nos conectar?
 
-Estou ativamente buscando minha primeira oportunidade CLT em **mobile**, **cloud** ou **suporte/operações**.
+Aberto a oportunidades em **desenvolvimento mobile**, **cloud** e **engenharia de software**.
 
 Disponível pra **remoto em todo o Brasil** ou presencial em **Salvador / BA**.
 
