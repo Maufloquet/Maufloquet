@@ -1,7 +1,7 @@
-<h1 align="center">🍊 Olá, eu sou o Mau!</h1>
+<h1 align="center">🍊 Olá, eu sou o Mauricio!</h1>
 
 <p align="center">
-  Sou desenvolvedor recém-formado em ADS com trajetória multidisciplinar.<br>
+  Sou desenvolvedor formado em ADS com trajetória multidisciplinar.<br>
   Comecei em <strong>vendas técnicas</strong>, passei por <strong>suporte corporativo N1/N2</strong> e hoje estou construindo<br>
   o <strong>Datestre</strong> solo — aplicativo Flutter com IA integrada, em beta com testers reais (mai/2026).
 </p>
