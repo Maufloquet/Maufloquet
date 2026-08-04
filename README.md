@@ -1,130 +1,68 @@
-<h1 align="center">🍊 Olá, eu sou o Mauricio!</h1>
+<h1 align="center">Mauricio Floquet</h1>
 
 <p align="center">
-  Desenvolvedor mobile e cloud — foco em <strong>Flutter</strong>, <strong>Firebase</strong> e integração com <strong>LLMs</strong>.<br>
-  Construo o <strong>Datestre</strong> solo — aplicativo Flutter com IA integrada, em beta com testers reais (mai/2026).
+<strong>Engenheiro de Dados @ Cidacs/Fiocruz Bahia</strong><br>
+Record Linkage · Entity Resolution · Geocodificação em escala · Dados de Saúde Pública
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mauriciofloquet"><img src="https://img.shields.io/badge/LinkedIn-mauriciofloquet-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:mauriciofloquet23@gmail.com"><img src="https://img.shields.io/badge/Email-mauriciofloquet23%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/📍_Salvador%2FBA-Brasil-009C3B?style=flat-square">
-  <img src="https://img.shields.io/badge/disponível_pra-remoto-success?style=flat-square">
+<a href="https://www.linkedin.com/in/mauriciofloquet"><img src="https://img.shields.io/badge/LinkedIn-mauriciofloquet-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+<a href="mailto:mauriciofloquet23@gmail.com"><img src="https://img.shields.io/badge/Email-mauriciofloquet23%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+<img src="https://img.shields.io/badge/Salvador%2FBA-Brasil-009C3B?style=flat-square">
 </p>
 
 ---
 
-## 📝 Sobre mim
+## Sobre mim
 
-- 🍊 **Idealizador e desenvolvedor solo do [Datestre](https://github.com/Maufloquet/datestre-showcase)** — aplicativo Flutter com IA integrada, em beta com testers reais (mai/2026)
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** pela Unifacs (2022 → 2025)
-- 📱 **Mobile cross-platform**: Flutter / Dart com 492 testes automatizados (unit + widget + integration)
-- ☁️ **Arquitetura serverless**: Firebase Auth + Firestore + Cloud Functions + Storage + Remote Config
-- 🤖 **Integração com LLMs**: Anthropic Claude (Haiku + Sonnet) com cache híbrido e fallback léxico offline
-- 🔒 **Conformidade LGPD nativa**: 100+ regras Firestore granulares, soft-delete, exportação de dados sob solicitação
-- 🚀 **Push notifications transacionais**: FCM + locais com dedup, race protection e logs estruturados
-- 🧪 **Moderação de imagem em produção**: Cloud Vision SafeSearch com thresholds calibrados pra app 18+
-- 🛠️ **DevOps**: Git, GitHub Actions, CI/CD, feature flags via Remote Config, ambiente isolado de produção
-- ☁️ **Cloud Computing**: AWS (Academy: Foundations · Developing · Operations) + Google Cloud Platform
+Engenheiro de Dados no **Cidacs/Fiocruz Bahia**, no grupo de pesquisa **ReLinKE** (Record Linkage and Knowledge Engineering), onde atuo na integração de grandes bases administrativas de saúde e proteção social por meio de record linkage, entity resolution e geocodificação.
 
-## 🛠️ Tecnologias e ferramentas
+- 🔗 **Pipelines de linkage** — desenvolvimento e manutenção com CIDACS-RL, PySpark e Elasticsearch sobre bases de centenas de milhões de registros
+- 🧹 **Preparação de dados** — normalização e padronização de fontes heterogêneas (SINASC, SIM, SINAN, CadÚnico, CNEFE), com tratamento de ruído, campos ausentes e variações de grafia
+- 🧩 **Blocking e geração de candidatos** — indexação e busca por similaridade textual para reduzir o espaço de comparação sem perder cobertura
+- 📍 **Geocodificação em larga escala** — padronização e georreferenciamento de endereços de baixa qualidade
+- 📊 **Qualidade do vínculo** — ajuste de parâmetros de similaridade e avaliação por precisão, recall, cobertura e falsos positivos, com revisão clerical de pares limítrofes
+- 🔁 **Reprodutibilidade** — versionamento, conteinerização e documentação técnica dos processos para times de pesquisa em saúde pública
 
-### Mobile & Linguagens
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</p>
+## Stack
 
-### Cloud & Backend
-<p>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
-  <img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white">
-  <img src="https://img.shields.io/badge/Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=white">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white">
-  <img src="https://img.shields.io/badge/Anthropic_Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white">
-</p>
+**Dados e linguagens**
 
-### DevOps & Ferramentas
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
 
-### Bancos & Networking
-<p>
-  <img src="https://img.shields.io/badge/Firestore_(NoSQL)-FFA000?style=for-the-badge&logo=firebase&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/TCP/IP-005571?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Redes-1F2937?style=for-the-badge">
-</p>
+**Busca e armazenamento**
 
-## 🌱 Atualmente estou
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black">
 
-- 🍊 Tirando o **Datestre** do beta pra produção (App Store + Play Store)
-- 📚 Estudando pra certificação **AWS Cloud Practitioner** (jun/2026)
-- 🛠️ Aprofundando em arquitetura serverless e integração com LLMs em produção
-- 🤝 Aberto a colaborações e novas oportunidades em **mobile** ou **cloud**
+**Infraestrutura e DevOps**
 
-## 🚀 Projeto em destaque
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white">
 
-### 🍊 [Datestre](https://github.com/Maufloquet/datestre-showcase) — Plataforma de inteligência sobre relacionamentos
+**Também trabalho com**
 
-Aplicativo Flutter cross-platform com IA integrada para análise contextual de relatos sobre dates. Em **beta** com testers reais.
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
 
-**Stack técnica:**
-- 📱 Flutter / Dart (Android + iOS) · Provider · 492 testes automatizados
-- ☁️ Firebase (Auth com claims customizadas, Firestore com 100+ rules, Cloud Functions Node.js, Storage, FCM, Remote Config)
-- 🤖 Anthropic Claude (Haiku + Sonnet) com cache híbrido e fallback léxico offline
-- 🛡️ Cloud Vision SafeSearch para moderação de imagem em produção
-- 🔒 LGPD-nativo: consentimento explícito, soft-delete, exportação, auditoria
+## Projetos
 
-**Diferenciais:**
-- Cache híbrido reduz custo de API em ~60% sem perder personalização
-- Disponibilidade efetiva de ~99,5% mesmo com falhas da API externa
-- Push notifications com dedup transacional contra race conditions
-- Arquitetura solo, decisões 100% próprias, do conceito à operação em produção
+**🔎 [cnefe-match](https://github.com/Maufloquet/cnefe-match)** — Geocodificação de endereços contra o CNEFE Bahia (Censo 2022) usando Elasticsearch: normalização de endereços, estratégias de blocking e ranqueamento por similaridade textual. *Python · Elasticsearch*
 
-[**Vê o repositório de vitrine →**](https://github.com/Maufloquet/datestre-showcase)
+**🍊 [datestre-showcase](https://github.com/Maufloquet/datestre-showcase)** — Aplicativo mobile com IA integrada e arquitetura serverless, construído solo do conceito à operação em produção. *Flutter · Firebase · Cloud Functions*
 
-## 🎓 Formação & Certificações
+**🪑 [reabilites-site](https://github.com/Maufloquet/reabilites-site)** — Site institucional estático, com foco em performance e SEO. *Astro · Tailwind · TypeScript*
 
-- 🎓 **Análise e Desenvolvimento de Sistemas** — Unifacs (Universidade Salvador) · 2022 → 2025
+## Trajetória
+
+- 🧬 **Engenheiro de Dados** — Cidacs / Fiocruz Bahia (2026 → atual)
+- 🖥️ **Analista de Sistemas** — Armazém Decor (2025 → 2026): ERP, modelagem de dados de vendas e relatórios para decisão comercial
+- 🛠️ **Estagiário de TI** — ClivaleMais Saúde Integrada (2025): suporte N1/N2, infraestrutura de rede, Windows e Linux
+
+## Formação e certificações
+
+- 🎓 **Análise e Desenvolvimento de Sistemas** — Unifacs (Universidade Salvador), 2022 → 2025
 - ☁️ **AWS Academy** — Cloud Foundations · Cloud Developing · Cloud Operations
-- 🔜 **Em estudo:** AWS Cloud Practitioner (jun/2026)
 
+## Contato
 
-## 💬 Vamos nos conectar?
-
-Aberto a oportunidades em **desenvolvimento mobile**, **cloud** e **engenharia de software**.
-
-Disponível pra **remoto em todo o Brasil** ou presencial em **Salvador / BA**.
-
-Topa um papo? Manda mensagem:
-
-- 💼 [LinkedIn — Mauricio Floquet](https://www.linkedin.com/in/mauriciofloquet)
-- 📧 [mauriciofloquet23@gmail.com](mailto:mauriciofloquet23@gmail.com)
-- 🌐 [datestre.web.app](https://datestre.web.app)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Maufloquet&show_icons=true&hide_border=true&theme=default&include_all_commits=true&count_private=true">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maufloquet&layout=compact&hide_border=true&theme=default&langs_count=10">
-</p>
-
-<p align="center">
-  <sub>👀 Feito com Flutter no celular · Firebase no servidor · café em Salvador.</sub>
-</p>  
+- 💼 [linkedin.com/in/mauriciofloquet](https://www.linkedin.com/in/mauriciofloquet)
+- 📧 mauriciofloquet23@gmail.com
+- 📍 Salvador, Bahia, Brasil
