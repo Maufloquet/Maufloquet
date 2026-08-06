@@ -50,13 +50,6 @@ Engenheiro de Dados no **Cidacs/Fiocruz Bahia**, no grupo de pesquisa **ReLinKE*
 
 **🪑 [reabilites-site](https://github.com/Maufloquet/reabilites-site)** — Site institucional estático, com foco em performance e SEO. *Astro · Tailwind · TypeScript*
 
-## GitHub em números
-
-<p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Maufloquet&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true">
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maufloquet&layout=compact&langs_count=8&hide_border=true">
-</p>
-
 ## Trajetória
 
 - 🧬 **Engenheiro de Dados** — Cidacs / Fiocruz Bahia (2026 → atual)
