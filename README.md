@@ -44,11 +44,18 @@ Engenheiro de Dados no **Cidacs/Fiocruz Bahia**, no grupo de pesquisa **ReLinKE*
 
 ## Projetos
 
-**🔎 [cnefe-match](https://github.com/Maufloquet/cnefe-match)** — Geocodificação de endereços contra o CNEFE Bahia (Censo 2022) usando Elasticsearch: normalização de endereços, estratégias de blocking e ranqueamento por similaridade textual. *Python · Elasticsearch*
+**🔎 [cnefe-match](https://github.com/Maufloquet/cnefe-match)** — Geocodificação de endereços contra o CNEFE Bahia (Censo 2022, ~9M registros) usando Elasticsearch: normalização de endereços, blocking em três camadas e ranqueamento por similaridade textual, com flag de ambiguidade para pares de baixa confiança. *Python · Elasticsearch · Docker*
 
 **🍊 [datestre-showcase](https://github.com/Maufloquet/datestre-showcase)** — Aplicativo mobile com IA integrada e arquitetura serverless, construído solo do conceito à operação em produção. *Flutter · Firebase · Cloud Functions*
 
 **🪑 [reabilites-site](https://github.com/Maufloquet/reabilites-site)** — Site institucional estático, com foco em performance e SEO. *Astro · Tailwind · TypeScript*
+
+## GitHub em números
+
+<p align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Maufloquet&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true">
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maufloquet&layout=compact&langs_count=8&hide_border=true">
+</p>
 
 ## Trajetória
 
@@ -66,3 +73,27 @@ Engenheiro de Dados no **Cidacs/Fiocruz Bahia**, no grupo de pesquisa **ReLinKE*
 - 💼 [linkedin.com/in/mauriciofloquet](https://www.linkedin.com/in/mauriciofloquet)
 - 📧 mauriciofloquet23@gmail.com
 - 📍 Salvador, Bahia, Brasil
+
+---
+
+<details>
+<summary><strong>🇬🇧 English version</strong></summary>
+
+<br>
+
+**Data Engineer at Cidacs/Fiocruz Bahia**, part of the ReLinKE research group (Record Linkage and Knowledge Engineering), integrating large administrative health and social protection databases through record linkage, entity resolution and geocoding.
+
+- **Linkage pipelines** — built and maintained with CIDACS-RL, PySpark and Elasticsearch over datasets with hundreds of millions of records
+- **Data preparation** — normalisation and standardisation of heterogeneous Brazilian public health sources, handling noise, missing fields and spelling variation
+- **Blocking and candidate generation** — indexing and text similarity search to shrink the comparison space without losing coverage
+- **Large-scale geocoding** — standardising and georeferencing low-quality addresses
+- **Link quality** — similarity threshold tuning, evaluation with precision, recall, coverage and false-positive rates, plus clerical review of borderline pairs
+- **Reproducibility** — version control, containerisation and technical documentation for research teams
+
+**Stack:** Python · PySpark · SQL · PostgreSQL · Elasticsearch · Docker · Linux · Git · AWS. Also works with Flutter, Dart, Firebase and TypeScript.
+
+**Education:** BSc in Systems Analysis and Development, Universidade Salvador (2022–2025). AWS Academy: Cloud Foundations, Developing and Operations.
+
+**Based in** Salvador, Bahia, Brazil.
+
+</details>
